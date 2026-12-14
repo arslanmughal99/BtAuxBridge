@@ -76,7 +76,7 @@ own master clock.
 
 ## Demo
 
-<video src="assets/demo.mp4" controls width="100%"></video>
+[![Watch the demo](https://img.youtube.com/vi/1VMefrk0MFA/hqdefault.jpg)](https://youtube.com/shorts/1VMefrk0MFA)
 
 ## Build & flash
 
