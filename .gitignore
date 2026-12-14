@@ -1,0 +1,7 @@
+.pio/
+.vscode/
+.claude/settings.local.json
+sdkconfig
+sdkconfig.old
+sdkconfig.*
+!sdkconfig.defaults
